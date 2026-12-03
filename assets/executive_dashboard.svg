@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="575" viewBox="0 0 960 575" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <rect width="960" height="575" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+  <rect width="960" height="68" rx="14" fill="#0F172A" />
+  <rect y="50" width="960" height="18" fill="#0F172A" />
+  <text x="32" y="33" font-size="20" font-weight="700" fill="#FFFFFF">E-Commerce Sales &amp; Customer Retention — Executive Dashboard</text>
+  <text x="32" y="53" font-size="12" fill="#94A3B8">SQL (SQLite CTEs &amp; Window Functions) | Python (Pandas ETL) | Power BI Star Schema &amp; RFM Analysis (2024–2025)</text>
+
+  <!-- 4 Top KPI Cards -->
+  <rect x="32" y="84" width="212" height="72" rx="10" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="48" y="106" font-size="10.5" font-weight="700" fill="#1D4ED8">NET REVENUE (DELIVERED)</text>
+  <text x="48" y="136" font-size="24" font-weight="800" fill="#0F172A">$2.17M</text>
+  <text x="148" y="136" font-size="10.5" fill="#475569">35.6% margin</text>
+
+  <rect x="260" y="84" width="212" height="72" rx="10" fill="#ECFDF5" stroke="#A7F3D0" />
+  <text x="276" y="106" font-size="10.5" font-weight="700" fill="#047857">REPEAT CUSTOMER RATE</text>
+  <text x="276" y="136" font-size="24" font-weight="800" fill="#0F172A">75.7%</text>
+  <text x="362" y="136" font-size="10.5" fill="#475569">2,152 buyers</text>
+
+  <rect x="488" y="84" width="212" height="72" rx="10" fill="#FEF3C7" stroke="#FDE68A" />
+  <text x="504" y="106" font-size="10.5" font-weight="700" fill="#B45309">AT-RISK &amp; HIBERNATING REV</text>
+  <text x="504" y="136" font-size="24" font-weight="800" fill="#0F172A">$346K</text>
+  <text x="590" y="136" font-size="10.5" fill="#475569">win-back target</text>
+
+  <rect x="716" y="84" width="212" height="72" rx="10" fill="#FEF2F2" stroke="#FECACA" />
+  <text x="732" y="106" font-size="10.5" font-weight="700" fill="#B91C1C">OVERALL RETURN RATE</text>
+  <text x="732" y="136" font-size="24" font-weight="800" fill="#0F172A">7.2%</text>
+  <text x="808" y="136" font-size="10.5" fill="#475569">Apparel: 14.2%</text>
+
+  <!-- Mid-Left: Monthly Revenue Trend -->
+  <text x="40" y="186" font-size="13.5" font-weight="700" fill="#0F172A">Monthly Net Revenue Trend (Jan 2024 – Dec 2025)</text>
+  <line x1="48" y1="330" x2="462" y2="330" stroke="#CBD5E1" stroke-width="1.2" />
+  <polygon points="48,330 48.0,329.7 65.8,321.0 83.7,310.8 101.5,299.7 119.3,295.7 137.1,291.1 155.0,285.3 172.8,261.1 190.6,264.1 208.4,240.6 226.3,241.1 244.1,253.7 261.9,247.4 279.7,244.1 297.6,250.9 315.4,250.6 333.2,245.1 351.0,248.7 368.9,239.8 386.7,245.5 404.5,220.8 422.3,228.1 440.2,220.5 458.0,224.3 458,330" fill="#2563EB" opacity="0.12" />
+  <polyline points="48.0,329.7 65.8,321.0 83.7,310.8 101.5,299.7 119.3,295.7 137.1,291.1 155.0,285.3 172.8,261.1 190.6,264.1 208.4,240.6 226.3,241.1 244.1,253.7 261.9,247.4 279.7,244.1 297.6,250.9 315.4,250.6 333.2,245.1 351.0,248.7 368.9,239.8 386.7,245.5 404.5,220.8 422.3,228.1 440.2,220.5 458.0,224.3" fill="none" stroke="#2563EB" stroke-width="2.6" />
+  <text x="48" y="348" font-size="10" fill="#64748B">2024-01</text>
+  <text x="242" y="348" font-size="10" fill="#64748B">2025-01</text>
+  <text x="424" y="348" font-size="10" fill="#64748B">2025-12</text>
+
+  <!-- Mid-Right: Category Performance -->
+  <line x1="490" y1="172" x2="490" y2="375" stroke="#E2E8F0" stroke-width="1" />
+  <text x="515" y="186" font-size="13.5" font-weight="700" fill="#0F172A">Category Net Revenue &amp; Return Rate</text>
+  <text x="515" y="224" font-size="11" font-weight="600" fill="#1E293B">Electronics</text><rect x="645" y="210" width="215" height="18" rx="4" fill="#0F766E" /><text x="867" y="223" font-size="10.5" fill="#334155">$1115K</text><text x="908" y="223" text-anchor="end" font-size="10.5" font-weight="700" fill="#059669">8.4% ret</text><text x="515" y="256" font-size="11" font-weight="600" fill="#1E293B">Home & Kitchen</text><rect x="645" y="242" width="64" height="18" rx="4" fill="#0F766E" /><text x="716" y="255" font-size="10.5" fill="#334155">$332K</text><text x="908" y="255" text-anchor="end" font-size="10.5" font-weight="700" fill="#059669">4.8% ret</text><text x="515" y="288" font-size="11" font-weight="600" fill="#1E293B">Apparel</text><rect x="645" y="274" width="48" height="18" rx="4" fill="#0F766E" /><text x="700" y="287" font-size="10.5" fill="#334155">$254K</text><text x="908" y="287" text-anchor="end" font-size="10.5" font-weight="700" fill="#DC2626">14.2% ret</text><text x="515" y="320" font-size="11" font-weight="600" fill="#1E293B">Sports & Outdoors</text><rect x="645" y="306" width="48" height="18" rx="4" fill="#0F766E" /><text x="700" y="319" font-size="10.5" fill="#334155">$249K</text><text x="908" y="319" text-anchor="end" font-size="10.5" font-weight="700" fill="#059669">6.5% ret</text><text x="515" y="352" font-size="11" font-weight="600" fill="#1E293B">Beauty & Personal </text><rect x="645" y="338" width="27" height="18" rx="4" fill="#0F766E" /><text x="679" y="351" font-size="10.5" fill="#334155">$143K</text><text x="908" y="351" text-anchor="end" font-size="10.5" font-weight="700" fill="#059669">3.0% ret</text><text x="515" y="384" font-size="11" font-weight="600" fill="#1E293B">Office & Stationer</text><rect x="645" y="370" width="15" height="18" rx="4" fill="#0F766E" /><text x="667" y="383" font-size="10.5" fill="#334155">$81K</text><text x="908" y="383" text-anchor="end" font-size="10.5" font-weight="700" fill="#059669">3.9% ret</text>
+
+  <!-- Bottom: RFM Revenue Share -->
+  <line x1="32" y1="382" x2="928" y2="382" stroke="#E2E8F0" stroke-width="1" />
+  <text x="40" y="404" font-size="13.5" font-weight="700" fill="#0F172A">RFM Customer Segmentation — Revenue Contribution &amp; Customer Count</text>
+  <line x1="40" y1="515" x2="920" y2="515" stroke="#CBD5E1" stroke-width="1.2" />
+  <rect x="46" y="410" width="92" height="105" rx="5" fill="#059669" /><text x="92" y="404" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">$1030K (47%)</text><text x="92" y="532" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">Champions</text><text x="92" y="546" text-anchor="middle" font-size="9.5" fill="#64748B">451 customers</text><rect x="194" y="476" width="92" height="39" rx="5" fill="#2563EB" /><text x="240" y="470" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">$389K (18%)</text><text x="240" y="532" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">Loyal</text><text x="240" y="546" text-anchor="middle" font-size="9.5" fill="#64748B">255 customers</text><rect x="342" y="486" width="92" height="29" rx="5" fill="#D97706" /><text x="388" y="480" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">$286K (13%)</text><text x="388" y="532" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">At Risk</text><text x="388" y="546" text-anchor="middle" font-size="9.5" fill="#64748B">274 customers</text><rect x="490" y="490" width="92" height="25" rx="5" fill="#64748B" /><text x="536" y="484" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">$255K (12%)</text><text x="536" y="532" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">Lost</text><text x="536" y="546" text-anchor="middle" font-size="9.5" fill="#64748B">752 customers</text><rect x="638" y="501" width="92" height="14" rx="5" fill="#0891B2" /><text x="684" y="495" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">$143K (7%)</text><text x="684" y="532" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">Potential Loyalists</text><text x="684" y="546" text-anchor="middle" font-size="9.5" fill="#64748B">253 customers</text><rect x="786" y="509" width="92" height="6" rx="5" fill="#DC2626" /><text x="832" y="503" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">$60K (3%)</text><text x="832" y="532" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">Hibernating</text><text x="832" y="546" text-anchor="middle" font-size="9.5" fill="#64748B">76 customers</text>
+</svg>

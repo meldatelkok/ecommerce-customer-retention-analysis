@@ -1,0 +1,11 @@
+{
+  "raw_order_rows": 11187,
+  "raw_customer_rows": 2200,
+  "raw_product_rows": 48,
+  "missing_regions_imputed": 144,
+  "duplicate_orders_removed": 65,
+  "invalid_negative_qty_removed": 18,
+  "status_casing_standardized": 704,
+  "missing_discounts_imputed": 246,
+  "clean_order_rows": 11104
+}

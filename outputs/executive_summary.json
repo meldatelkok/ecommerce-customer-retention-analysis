@@ -1,0 +1,13 @@
+{
+  "total_orders": 11104,
+  "active_buyers": 2152,
+  "total_net_revenue": 2173540.95,
+  "total_gross_profit": 773652.07,
+  "gross_margin_pct": 35.6,
+  "repeat_customer_rate_pct": 75.7,
+  "overall_return_rate_pct": 7.2,
+  "apparel_return_rate_pct": 14.23,
+  "at_risk_revenue": 346161.38,
+  "champions_loyal_rev_share_pct": 65.3,
+  "champions_loyal_cust_share_pct": 32.8
+}

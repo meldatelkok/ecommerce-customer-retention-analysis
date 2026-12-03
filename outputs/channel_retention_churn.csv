@@ -1,0 +1,6 @@
+acquisition_channel,active_buyers,repeat_buyers,repeat_rate_pct,churned_90d_customers,churn_rate_90d_pct,avg_clv_usd
+Email / CRM,471,366,77.71,229,48.62,1061.15
+Affiliate,221,165,74.66,120,54.3,1018.7
+Referral,304,229,75.33,159,52.3,1012.65
+Organic Search,603,444,73.63,291,48.26,1001.21
+Paid Social,553,424,76.67,277,50.09,971.12

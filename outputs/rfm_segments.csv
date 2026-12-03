@@ -1,0 +1,8 @@
+rfm_segment,customer_count,customer_share_pct,avg_recency_days,avg_frequency,avg_clv_usd,total_revenue_usd,revenue_share_pct
+Champions,451,20.96,27.2,9.76,2284.07,1030115.45,47.39
+Loyal Customers,255,11.85,72.7,7.38,1525.55,389014.28,17.9
+At Risk,274,12.73,178.8,4.6,1044.61,286222.05,13.17
+Lost / Low Engagement,752,34.94,305.7,1.91,338.79,254766.94,11.72
+Potential Loyalists,253,11.76,25.3,2.86,565.49,143068.67,6.58
+Hibernating High-Value,76,3.53,331.2,1.66,788.68,59939.33,2.76
+New / Recent Buyers,91,4.23,31.5,1.0,114.44,10414.23,0.48

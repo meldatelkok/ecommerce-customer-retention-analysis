@@ -1,0 +1,4 @@
+order_status,order_count,pct_of_orders,total_gross_revenue,total_net_revenue
+Delivered,9923,89.36,2173540.95,2173540.95
+Returned,804,7.24,193711.78,0.0
+Cancelled,377,3.4,88245.1,0.0

@@ -1,0 +1,49 @@
+product_id,product_name,category,unit_price,unit_cost
+PRD-1001,Electronics Item 01,Electronics,418.03,280.31
+PRD-1002,Electronics Item 02,Electronics,358.64,253.55
+PRD-1003,Electronics Item 03,Electronics,411.41,265.84
+PRD-1004,Electronics Item 04,Electronics,177.7,126.8
+PRD-1005,Electronics Item 05,Electronics,304.93,202.13
+PRD-1006,Electronics Item 06,Electronics,203.29,133.85
+PRD-1007,Electronics Item 07,Electronics,124.27,81.06
+PRD-1008,Electronics Item 08,Electronics,410.8,276.84
+PRD-1009,Home Item 01,Home & Kitchen,33.52,18.75
+PRD-1010,Home Item 02,Home & Kitchen,63.93,34.33
+PRD-1011,Home Item 03,Home & Kitchen,53.0,30.02
+PRD-1012,Home Item 04,Home & Kitchen,104.76,61.92
+PRD-1013,Home Item 05,Home & Kitchen,39.83,22.29
+PRD-1014,Home Item 06,Home & Kitchen,64.17,35.86
+PRD-1015,Home Item 07,Home & Kitchen,153.05,90.93
+PRD-1016,Home Item 08,Home & Kitchen,127.61,74.34
+PRD-1017,Apparel Item 01,Apparel,47.85,23.04
+PRD-1018,Apparel Item 02,Apparel,96.83,48.54
+PRD-1019,Apparel Item 03,Apparel,75.35,38.29
+PRD-1020,Apparel Item 04,Apparel,101.24,47.55
+PRD-1021,Apparel Item 05,Apparel,64.51,29.94
+PRD-1022,Apparel Item 06,Apparel,97.38,46.69
+PRD-1023,Apparel Item 07,Apparel,74.36,35.58
+PRD-1024,Apparel Item 08,Apparel,45.61,23.66
+PRD-1025,Beauty Item 01,Beauty & Personal Care,45.94,21.02
+PRD-1026,Beauty Item 02,Beauty & Personal Care,27.08,12.24
+PRD-1027,Beauty Item 03,Beauty & Personal Care,32.72,13.3
+PRD-1028,Beauty Item 04,Beauty & Personal Care,55.36,24.37
+PRD-1029,Beauty Item 05,Beauty & Personal Care,70.19,32.04
+PRD-1030,Beauty Item 06,Beauty & Personal Care,68.0,29.31
+PRD-1031,Beauty Item 07,Beauty & Personal Care,37.2,14.55
+PRD-1032,Beauty Item 08,Beauty & Personal Care,36.43,14.76
+PRD-1033,Sports Item 01,Sports & Outdoors,130.06,70.84
+PRD-1034,Sports Item 02,Sports & Outdoors,46.33,24.94
+PRD-1035,Sports Item 03,Sports & Outdoors,167.94,92.81
+PRD-1036,Sports Item 04,Sports & Outdoors,38.08,19.3
+PRD-1037,Sports Item 05,Sports & Outdoors,55.96,31.67
+PRD-1038,Sports Item 06,Sports & Outdoors,193.16,102.94
+PRD-1039,Sports Item 07,Sports & Outdoors,193.14,109.78
+PRD-1040,Sports Item 08,Sports & Outdoors,54.4,30.45
+PRD-1041,Office Item 01,Office & Stationery,56.12,28.3
+PRD-1042,Office Item 02,Office & Stationery,60.26,32.45
+PRD-1043,Office Item 03,Office & Stationery,25.91,13.88
+PRD-1044,Office Item 04,Office & Stationery,36.81,19.21
+PRD-1045,Office Item 05,Office & Stationery,32.42,15.55
+PRD-1046,Office Item 06,Office & Stationery,16.52,8.49
+PRD-1047,Office Item 07,Office & Stationery,38.65,19.11
+PRD-1048,Office Item 08,Office & Stationery,84.28,40.89
